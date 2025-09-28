@@ -23,26 +23,26 @@ The goal of the project was to:
 
    ### Industry Standardization (Before & After)
    **Before:**  
-   ![Before](images/merge_industry_names_before.jpg)
+   ![Before](images/merge_industry_names_before.JPG)
 
    **After:**  
-   ![After](images/merge_industry_names_after.jpg)
+   ![After](images/merge_industry_names_after.JPG)
 
    ### Country Name Cleaning (Before & After)
    **Before:**  
-   ![Before](images/clean_country_names_before.jpg)
+   ![Before](images/clean_country_names_before.JPG)
 
    **After:**  
-   ![After](images/clean_country_names_after.jpg)
+   ![After](images/clean_country_names_after.JPG)
 
 4. **Convert date column** from text to SQL DATE format  
 
    ### Date Column Cleaning (Before & After)
    **Before:**  
-   ![Before](images/dates_before.jpg)
+   ![Before](images/dates_before.JPG)
 
    **After:**  
-   ![After](images/dates_after.jpg)
+   ![After](images/dates_after.JPG)
 
 5. **Handle NULL values**
    - Replace empty strings with NULL
